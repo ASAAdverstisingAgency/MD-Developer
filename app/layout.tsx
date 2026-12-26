@@ -25,6 +25,17 @@ const poppins = Poppins({
 export const metadata: Metadata = {
   title: "MD Developers | Land to Landmark",
   description: site.description,
+  icons: {
+    icon: [
+      {
+        url: "/images/MD_Developer_site_icon.png",
+        type: "image/png",
+        sizes: "32x32",
+      },
+    ],
+    shortcut: "/images/MD_Developer_site_icon.png",
+    apple: "/images/MD_Developer_site_icon.png",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
