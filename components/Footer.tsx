@@ -1,11 +1,5 @@
 import Image from "next/image";
-import { site } from "@/lib/site";
-
-const companyLinks = [
-  { label: "Mission & Vision", href: "#mission" },
-  { label: "Overview", href: "#overview" },
-  { label: "Contact Us", href: "#callback" },
-] as const;
+import { navLinks, site } from "@/lib/site";
 
 export default function Footer() {
   return (
@@ -26,7 +20,7 @@ export default function Footer() {
         <div>
           <p className="type-label">Company</p>
           <ul className="mt-4 space-y-2.5">
-            {companyLinks.map((link) => (
+            {navLinks.map((link) => (
               <li key={link.label}>
                 <a href={link.href} className="type-body text-white/75 transition hover:text-gold-soft">
                   {link.label}

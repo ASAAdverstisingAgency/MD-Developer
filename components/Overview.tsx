@@ -27,25 +27,27 @@ export default function Overview() {
           </div>
         </div>
 
-        <div className="relative min-h-[320px] overflow-hidden bg-[#e4dccf] sm:min-h-[420px] lg:min-h-full">
-          <Image
-            src="/images/MN-RAIPUR-MAIN.jpg"
-            alt="Crown Business Centre"
-            fill
-            sizes="(max-width: 1024px) 100vw, 50vw"
-            className="object-cover object-center"
-          />
-        </div>
-      </div>
+        <div className="relative min-h-[320px] bg-[#e4dccf] sm:min-h-[420px] lg:min-h-full">
+          <div className="absolute inset-0 overflow-hidden">
+            <Image
+              src="/images/MN-RAIPUR-MAIN.jpg"
+              alt="Crown Business Centre"
+              fill
+              sizes="(max-width: 1024px) 100vw, 50vw"
+              className="object-cover object-center"
+            />
+          </div>
 
-      <div className="absolute top-[58%] left-1/2 z-10 h-[8.25rem] w-[8.25rem] -translate-x-1/2 -translate-y-1/2 lg:top-1/2">
-        <Image
-          src="/images/ICON.png"
-          alt="MD Developers"
-          width={496}
-          height={496}
-          className="h-full w-full"
-        />
+          <div className="absolute top-0 left-1/2 z-10 h-[8.25rem] w-[8.25rem] -translate-x-1/2 -translate-y-1/2 lg:top-1/2 lg:left-0">
+            <Image
+              src="/images/ICON.png"
+              alt="MD Developers"
+              width={496}
+              height={496}
+              className="h-full w-full"
+            />
+          </div>
+        </div>
       </div>
     </section>
   );
