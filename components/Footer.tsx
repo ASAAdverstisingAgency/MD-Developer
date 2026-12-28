@@ -1,10 +1,12 @@
 import Image from "next/image";
+import ContactList from "@/components/ContactList";
+import SocialIcons from "@/components/SocialIcons";
 import { navLinks, site } from "@/lib/site";
 
 export default function Footer() {
   return (
     <footer id="contact" className="scroll-mt-24 bg-charcoal text-white">
-      <div className="site-shell grid gap-10 py-14 md:grid-cols-3">
+      <div className="site-shell grid gap-10 py-14 md:grid-cols-[auto_auto_minmax(0,1fr)] md:gap-10 lg:grid-cols-[1fr_0.7fr_1.3fr] lg:gap-10 xl:grid-cols-3">
         <div>
           <a href="#hero" aria-label="MD Developers home">
             <Image
@@ -15,6 +17,7 @@ export default function Footer() {
               className="h-16 w-auto"
             />
           </a>
+          <SocialIcons />
         </div>
 
         <div>
@@ -30,25 +33,9 @@ export default function Footer() {
           </ul>
         </div>
 
-        <div>
+        <div className="min-w-0">
           <p className="type-label">Get in Touch</p>
-          <ul className="type-body mt-4 space-y-3 text-white/75">
-            <li>
-              <a href={site.phoneHref} className="hover:text-gold-soft">
-                {site.phone}
-              </a>
-            </li>
-            <li>
-              <a href={`mailto:${site.email}`} className="hover:text-gold-soft">
-                {site.email}
-              </a>
-            </li>
-            <li>
-              <a href={site.mapsUrl} target="_blank" rel="noopener noreferrer" className="hover:text-gold-soft">
-                {site.address}
-              </a>
-            </li>
-          </ul>
+          <ContactList />
         </div>
       </div>
 
