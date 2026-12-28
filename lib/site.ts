@@ -1,3 +1,5 @@
+export const siteUrl = "https://www.mddevelopers.co";
+
 export const site = {
   name: "MD Developers",
   tagline: "Land to Landmark",
