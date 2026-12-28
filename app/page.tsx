@@ -1,5 +1,6 @@
 import Image, { getImageProps } from "next/image";
 import FollowIcons from "@/components/FollowIcons";
+import { socialLinks } from "@/lib/site";
 
 const brands = [
   {
@@ -8,6 +9,7 @@ const brands = [
     width: 2474,
     height: 1401,
     logoClass: "w-[80%] max-w-[220px] md:w-full",
+    links: socialLinks.md,
   },
   {
     src: "/images/Crown logo.webp",
@@ -15,6 +17,7 @@ const brands = [
     width: 2533,
     height: 1201,
     logoClass: "w-[94%] max-w-[280px] md:w-full",
+    links: socialLinks.crown,
   },
 ] as const;
 
@@ -35,7 +38,7 @@ function BrandBlock({ brand }: { brand: (typeof brands)[number] }) {
       <p className="mt-3 font-display text-[0.62rem] font-bold tracking-[0.1em] whitespace-nowrap text-gold uppercase min-[400px]:text-[0.7rem] sm:mt-5 sm:text-sm sm:tracking-[0.16em] md:mt-6 md:text-lg [@media(max-height:500px)]:mt-3">
         Follow us on
       </p>
-      <FollowIcons />
+      <FollowIcons brand={brand.alt} links={brand.links} />
     </section>
   );
 }

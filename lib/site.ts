@@ -22,6 +22,23 @@ export const site = {
   reraUrl: "https://rera.cgstate.gov.in/",
 } as const;
 
+export const socialLinks = {
+  md: {
+    instagram: "https://www.instagram.com/md.developers/",
+    facebook: "https://www.facebook.com/people/MD-Developers/61596146518082/",
+    linkedin: "https://www.linkedin.com/company/md-developers-raipur",
+    website: "https://www.mddevelopers.co/",
+  },
+  crown: {
+    instagram: "https://www.instagram.com/crownbusinesscentre/",
+    facebook: "https://www.facebook.com/people/Crown-business-center/61596245022954/",
+    linkedin: "https://www.linkedin.com/company/crown-business-centre/",
+    website: "https://crownbusinesscentre.com/",
+  },
+} as const;
+
+export type SocialLinks = (typeof socialLinks)[keyof typeof socialLinks];
+
 export const navLinks = [
   { label: "Home", href: "#hero" },
   { label: "About Us", href: "#mission" },
