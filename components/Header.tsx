@@ -9,7 +9,7 @@ const leftLinks = headerLinks.slice(0, 2);
 const rightLinks = headerLinks.slice(2);
 
 const linkClass =
-  "font-display text-[0.8rem] font-semibold tracking-[0.14em] text-charcoal/80 uppercase transition hover:text-gold xl:text-[0.86rem] xl:tracking-[0.16em]";
+  "font-display text-[0.9rem] font-semibold tracking-[0.14em] whitespace-nowrap text-charcoal/80 uppercase transition hover:text-gold lg:text-[0.95rem] xl:text-[1.05rem] xl:tracking-[0.16em]";
 
 export default function Header() {
   const [open, setOpen] = useState(false);
@@ -63,7 +63,7 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-50 border-y border-charcoal/15 bg-white text-charcoal">
       <div className="relative mx-auto flex h-[78px] w-full items-center justify-end px-5 sm:px-8 lg:grid lg:grid-cols-[1fr_auto_1fr] lg:justify-normal lg:px-8">
-        <nav className="hidden items-center justify-end gap-6 lg:flex xl:gap-9" aria-label="Primary left">
+        <nav className="hidden items-center justify-end gap-10 lg:flex xl:gap-14" aria-label="Primary left">
           {leftLinks.map((link) => (
             <a key={link.label} href={link.href} className={linkClass}>
               {link.label}
@@ -74,7 +74,7 @@ export default function Header() {
         <a
           href="#hero"
           aria-label="MD Developers home"
-          className="absolute top-1/2 left-5 -translate-y-1/2 sm:left-8 lg:static lg:translate-y-0 lg:justify-self-center lg:px-8 xl:px-10"
+          className="absolute top-1/2 left-5 -translate-y-1/2 sm:left-8 lg:static lg:translate-y-0 lg:justify-self-center lg:px-12 xl:px-16"
           onClick={() => setOpen(false)}
         >
           <Image
@@ -87,7 +87,7 @@ export default function Header() {
           />
         </a>
 
-        <nav className="hidden items-center justify-start gap-6 lg:flex xl:gap-9" aria-label="Primary right">
+        <nav className="hidden items-center justify-start gap-10 lg:flex xl:gap-14" aria-label="Primary right">
           {rightLinks.map((link) => (
             <a key={link.label} href={link.href} className={linkClass}>
               {link.label}
