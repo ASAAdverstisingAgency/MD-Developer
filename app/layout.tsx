@@ -25,6 +25,9 @@ const poppins = Poppins({
 export const metadata: Metadata = {
   title: "MD Developers | Land to Landmark",
   description: site.description,
+  verification: {
+    google: "Xs0jLTCJDopoQBkEGE7O4vkAgsZoCfH5T1K7Jdb0ZLk",
+  },
   icons: {
     icon: [
       {
