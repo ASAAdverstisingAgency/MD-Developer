@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
+import SocialIcons from "@/components/SocialIcons";
 import { navLinks } from "@/lib/site";
 
 const headerLinks = navLinks;
@@ -182,6 +183,9 @@ export default function Header() {
               </a>
             ))}
           </nav>
+          <div className="mt-auto shrink-0 px-5 pt-4 pb-[max(1.5rem,env(safe-area-inset-bottom))]">
+            <SocialIcons light />
+          </div>
         </div>
       </div>
     </header>
