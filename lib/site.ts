@@ -5,9 +5,9 @@ export const site = {
   tagline: "Land to Landmark",
   description:
     "MD Developers creates landmark commercial destinations in Raipur — from considered planning to finished addresses with lasting presence.",
-  phone: "+91 92381 05401",
-  phoneHref: "tel:+919238105401",
-  whatsappHref: "https://wa.me/919238105401",
+  phone: "0788 784 4444",
+  phoneHref: "tel:+917887844444",
+  whatsappHref: "https://wa.me/917887844444",
   email: "info@crownbusinesscentre.com",
   address:
     "Kh. No. 424/20, Saddu, opposite Bihan Hospital, Vidhan Sabha Road, Raipur, Chhattisgarh 492014",
