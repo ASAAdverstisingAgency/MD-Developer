@@ -9,7 +9,7 @@ export default function MissionVision() {
           Introducing
         </p>
         <h2 className="mt-5 font-display text-[2.35rem] leading-tight font-semibold tracking-[-0.02em] text-charcoal sm:text-5xl">
-          {site.projectName}
+          {site.name}
         </h2>
         <p className="type-body mt-5 max-w-xl text-charcoal/55">
           A thoughtfully envisioned commercial destination bringing together
