@@ -6,6 +6,7 @@ const reraRows = [
   { label: "RERA No.", value: site.rera },
   { label: "Project", value: site.projectName },
   { label: "Developer", value: site.name },
+  { label: "GST No.", value: site.gst },
 ];
 
 export default function CallBack() {

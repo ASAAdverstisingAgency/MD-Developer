@@ -19,6 +19,7 @@ export const site = {
   projectUrl: "https://crownbusinesscentre.com",
   aboutUrl: "https://crownbusinesscentre.com/about-us",
   rera: "PCGRERA261126002190",
+  gst: "22ACAFM2929E1ZO",
   reraUrl: "https://rera.cgstate.gov.in/",
 } as const;
 
