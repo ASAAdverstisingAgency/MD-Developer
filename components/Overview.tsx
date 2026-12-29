@@ -9,7 +9,7 @@ export default function Overview() {
         <div className="flex items-center bg-[#fdf6eb]">
           <div className="w-full py-16 pr-5 pl-[var(--content-inset)] sm:pr-10 lg:py-24 lg:pr-20">
             <p className="type-label">Overview</p>
-            <h2 className="type-section mt-4 max-w-md">More Than A Destination.</h2>
+            <h2 className="type-section mt-4 max-w-md">{site.projectName}</h2>
             <p className="type-body mt-5 max-w-md text-charcoal/75">
               A vision by MD Developers, {site.projectName} brings together
               retail, modern offices and lifestyle experiences in a dynamic

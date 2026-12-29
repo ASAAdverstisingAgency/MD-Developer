@@ -60,31 +60,21 @@ export default function CallBack() {
           </div>
         </div>
 
-        <aside className="mt-4 flex min-h-[220px] flex-col gap-8 rounded-2xl border border-charcoal/10 bg-cream p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8">
-          <div className="flex min-h-[156px] flex-col justify-between">
-            <div>
-              <p className="type-label">Location</p>
-              <h3 className="type-card mt-3">{site.projectName}</h3>
-              <p className="type-body mt-3 max-w-2xl text-charcoal/75">{site.address}</p>
-            </div>
-            <a
-              href={site.mapsUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="type-btn mt-6 inline-flex w-fit items-center gap-2 rounded-md bg-charcoal px-4 py-2 text-white transition hover:bg-charcoal/90"
-            >
-              Open in Maps
-              <ArrowRightIcon className="text-[0.75rem]" />
-            </a>
+        <aside className="mt-4 rounded-2xl border border-charcoal/10 bg-cream p-6 sm:p-8">
+          <div>
+            <p className="type-label">Location</p>
+            <h3 className="type-card mt-3">{site.name}</h3>
+            <p className="type-body mt-3 max-w-2xl text-charcoal/75">{site.address}</p>
           </div>
-          <Image
-            src="/images/Crown logo.webp"
-            alt="Crown Business Centre"
-            width={2533}
-            height={1201}
-            sizes="(max-width: 640px) 200px, 240px"
-            className="h-auto w-[200px] shrink-0 self-center sm:mr-2 sm:w-[240px]"
-          />
+          <a
+            href={site.mapsUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="type-btn mt-6 inline-flex w-fit items-center gap-2 rounded-md bg-charcoal px-4 py-2 text-white transition hover:bg-charcoal/90"
+          >
+            Open in Maps
+            <ArrowRightIcon className="text-[0.75rem]" />
+          </a>
         </aside>
       </div>
     </section>
