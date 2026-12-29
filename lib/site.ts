@@ -17,7 +17,7 @@ export const site = {
     "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1314.4855434414521!2d81.68882458349196!3d21.274374187582566!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a28e7b5db218fc5%3A0xbd70ecb92ba53bbd!2sCrown%20Business%20Centre!5e0!3m2!1sen!2sin!4v1798183045674!5m2!1sen!2sin",
   projectName: "Crown Business Centre",
   projectUrl: "https://crownbusinesscentre.com",
-  aboutUrl: "https://crownbusinesscentre.com/about-us",
+  aboutUrl: "/about-us",
   rera: "PCGRERA261126002190",
   gst: "22ACAFM2929E1ZO",
   reraUrl: "https://rera.cgstate.gov.in/",
@@ -41,8 +41,8 @@ export const socialLinks = {
 export type SocialLinks = (typeof socialLinks)[keyof typeof socialLinks];
 
 export const navLinks = [
-  { label: "Home", href: "#hero" },
-  { label: "About Us", href: "#mission" },
-  { label: "Project", href: "#overview" },
-  { label: "Contact Us", href: "#callback" },
+  { label: "Home", href: "/home-page" },
+  { label: "About Us", href: "/about-us" },
+  { label: "Project", href: "/home-page#overview" },
+  { label: "Contact Us", href: "/home-page#callback" },
 ] as const;

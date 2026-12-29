@@ -21,8 +21,6 @@ export default function MissionVision() {
         </p>
         <a
           href={site.aboutUrl}
-          target="_blank"
-          rel="noopener noreferrer"
           className="type-btn mt-8 inline-flex items-center gap-2 bg-[#1b2430] px-6 py-3 text-[0.72rem] tracking-[0.16em] text-white uppercase transition hover:bg-[#1b2430]/90"
         >
           Explore About Us

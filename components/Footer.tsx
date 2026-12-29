@@ -8,7 +8,7 @@ export default function Footer() {
     <footer id="contact" className="scroll-mt-24 bg-charcoal text-white">
       <div className="site-shell grid gap-10 py-14 md:grid-cols-[auto_auto_minmax(0,1fr)] md:gap-10 lg:grid-cols-[1fr_0.7fr_1.3fr] lg:gap-10 xl:grid-cols-3">
         <div>
-          <a href="#hero" aria-label="MD Developers home">
+          <a href="/home-page" aria-label="MD Developers home">
             <Image
               src="/images/MD Logo.png"
               alt="MD Developers"
