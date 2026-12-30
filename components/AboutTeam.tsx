@@ -34,7 +34,7 @@ function TeamPanel({ member, index }: { member: TeamMember; index: number }) {
         }`}
       >
         <div
-          className={`relative h-[42svh] max-h-[460px] min-h-[240px] w-full overflow-hidden bg-[#efe8de] lg:h-auto lg:max-h-none lg:min-h-[100svh] ${
+          className={`relative h-[42svh] max-h-[460px] min-h-[240px] w-full overflow-hidden bg-[#efe8de] md:portrait:max-lg:h-[52svh] md:portrait:max-lg:max-h-[580px] md:portrait:max-lg:min-h-[420px] lg:h-auto lg:max-h-none lg:min-h-[100svh] ${
             imageRight ? "lg:order-2" : ""
           }`}
         >
@@ -48,7 +48,7 @@ function TeamPanel({ member, index }: { member: TeamMember; index: number }) {
               fill
               loading={index === 0 ? "eager" : "lazy"}
               sizes="(max-width: 1023px) 100vw, 40vw"
-              className="object-cover object-top"
+              className="object-cover object-top md:portrait:max-lg:origin-top md:portrait:max-lg:scale-[1.12]"
             />
           </div>
         </div>
