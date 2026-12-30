@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import AboutTeam from "@/components/AboutTeam";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
@@ -44,29 +43,14 @@ export default function AboutUsPage() {
       <Header />
       <main>
         <section className="bg-[#f7f7f7]">
-          <div className="site-shell flex flex-col items-center py-16 text-center sm:py-20">
-            <p className="type-label text-charcoal/50">Developed by</p>
-            <Image
-              src="/images/MD Logo.png"
-              alt="MD Developers"
-              width={2474}
-              height={1401}
-              loading="eager"
-              className="mt-5 h-16 w-auto sm:h-20"
-            />
+          <div className="site-shell py-16 text-center sm:py-20">
             <h1 className="sr-only">About MD Developers</h1>
-            <p className="mt-4 font-display text-sm font-semibold tracking-[0.18em] text-gold uppercase">
-              Land to Landmark
-            </p>
-          </div>
-
-          <div className="site-shell pb-16 text-center sm:pb-20">
             <p className="type-label text-gold">About MD Developers</p>
             <h2 className="type-section mx-auto mt-4 max-w-3xl">
               Recognising Potential. Creating Possibilities.
             </h2>
             <span className="mx-auto mt-5 block h-px w-10 bg-gold" aria-hidden />
-            <div className="type-body mx-auto mt-8 max-w-3xl space-y-4 text-charcoal/70">
+            <div className="type-body mx-auto mt-8 max-w-5xl space-y-4 text-charcoal/70">
               {aboutIntro.map((paragraph) => (
                 <p key={paragraph}>{paragraph}</p>
               ))}
@@ -83,7 +67,7 @@ export default function AboutUsPage() {
               </h2>
             </div>
 
-            <div className="mt-10 grid gap-4 lg:grid-cols-2 lg:gap-6">
+            <div className="mx-auto mt-10 grid max-w-5xl gap-4 lg:grid-cols-2 lg:gap-6">
               <article className="border border-gold/30 bg-white/5 px-6 py-8 sm:px-8 sm:py-10">
                 <p className="type-label text-gold">Our Vision</p>
                 <h3 className="mt-3 font-display text-2xl font-semibold">Shaping What Comes Next.</h3>
@@ -118,21 +102,29 @@ export default function AboutUsPage() {
         <section className="bg-[#fbf8f2]">
           <div className="site-shell py-16 sm:py-20">
             <div className="text-center">
-              <p className="type-label text-gold">Why MD Developers</p>
-              <h2 className="type-section mx-auto mt-4 max-w-3xl">
-                Beyond Building. Focused on Possibilities.
+              <div className="flex items-center justify-center gap-3">
+                <span className="h-px w-8 bg-gold/70 sm:w-12" aria-hidden />
+                <p className="type-label text-gold">Why MD Developers</p>
+                <span className="h-px w-8 bg-gold/70 sm:w-12" aria-hidden />
+              </div>
+              <h2 className="type-section mx-auto mt-4 max-w-4xl">
+                Beyond Building. Focused on{" "}
+                <span className="font-semibold italic text-gold">Possibilities.</span>
               </h2>
-              <span className="mx-auto mt-5 block h-px w-10 bg-gold" aria-hidden />
             </div>
 
-            <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:gap-5">
               {whyPoints.map((point, index) => (
-                <article key={point.title} className="text-center">
-                  <div className="mx-auto flex h-12 w-12 items-center justify-center text-gold">
+                <article
+                  key={point.title}
+                  className="flex min-h-[280px] flex-col rounded-[22px] border border-charcoal/8 bg-white px-5 py-6 shadow-[0_10px_30px_rgba(27,23,20,0.04)] sm:px-6 sm:py-7"
+                >
+                  <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#f6ead4] text-gold">
                     {whyIcons[index]}
                   </div>
-                  <h3 className="type-card mt-4">{point.title}</h3>
-                  <p className="type-body mx-auto mt-3 max-w-[240px] text-charcoal/65">{point.text}</p>
+                  <h3 className="type-card mt-6 max-w-[12rem]">{point.title}</h3>
+                  <span className="mt-4 block h-px w-8 bg-gold" aria-hidden />
+                  <p className="type-body mt-4 text-charcoal/65">{point.text}</p>
                 </article>
               ))}
             </div>
